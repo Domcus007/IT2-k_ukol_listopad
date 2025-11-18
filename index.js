@@ -1,5 +1,5 @@
 // Program pro výpočet průměru známek
-let znamky = [1, 2, 3, 1, 2, 1]; // POLE
+let znamky = [1, 2, 2, 1, 1]; // POLE
 
 // VLASTNÍ FUNKCE
 function vypocitejPrumer(cisla) {
