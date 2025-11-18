@@ -20,5 +20,5 @@ console.log("Průměr je:", finalniPrumer);
 if (finalniPrumer <= 1.5) {
     console.log("Hodnocení: Průměr je skvělý!"); 
 } else {
-    console.log("Hodnocení: Průměr je potřeba zlepšit.");
+    console.log("Hodnocení: Průměr není ideální.");
 }
